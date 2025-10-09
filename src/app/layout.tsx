@@ -25,7 +25,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-<<<<<<< HEAD
     <html lang="es">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
         <Header />
@@ -36,15 +35,6 @@ export default function RootLayout({
         </main>
 
         <Footer />
-=======
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-   
-      
-        {children}
->>>>>>> 169c2a1 (Añadir animaciones al carrousel)
       </body>
     </html>
   );
