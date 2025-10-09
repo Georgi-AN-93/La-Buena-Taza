@@ -22,10 +22,10 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { name: "Inicio", href: "/" },
-    { name: "Servicios", href: "/servicios" },
-    { name: "Proyectos", href: "/proyectos" },
-    { name: "Contacto", href: "/contacto" },
+   
+    { name: "Catálogo", href: "/catalogo-cafes" },
+    { name: "Sobre Nosotros", href: "/sobre-nosotros" },
+    
   ];
 
   return (
