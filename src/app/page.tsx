@@ -1,4 +1,5 @@
 "use client";
+<<<<<<< HEAD
 
 import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import Image from "next/image";
@@ -53,6 +54,83 @@ export default function HomePage() {
               </CarouselItem>
             </CarouselContent>
           </Carousel>
+=======
+ 
+import Image from "next/image";
+
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+} from "@/components/ui/carousel";
+ 
+export default function HomePage() {
+ 
+  return (
+    <div className="min-h-screen flex flex-col bg-white">
+      {/* HEADER */}
+
+ 
+      {/* MAIN */}
+      <main className="flex-1 p-6 flex flex-col items-center md:items-start">
+        {/* TEXTO DE BIENVENIDA */}
+        <h2 className="text-4xl md:text-5xl font-extrabold text-amber-900 mb-8 text-center md:text-left">
+          Bienvenido a La Buena Taza ☕
+        </h2>
+ 
+        {/* CARRUSEL */}
+        <div className="w-full max-w-3xl mx-auto relative">
+
+<Carousel className="relative w-full md:h-[400px] h-64">
+  <CarouselPrevious />
+  <CarouselNext />
+ 
+  <CarouselContent>
+    <CarouselItem className="relative h-64 md:h-[400px]">
+      <Image
+        src="/cafes/americano.png"
+        alt="Café Americano"
+        fill
+        className="object-cover rounded-lg"
+      />
+    </CarouselItem>
+    <CarouselItem className="relative h-64 md:h-[400px]">
+      <Image
+        src="/cafes/cappuccino.png"
+        alt="Café Capuchino"
+        fill
+        className="object-cover rounded-lg"
+      />
+    </CarouselItem>
+    <CarouselItem className="relative h-64 md:h-[400px]">
+      <Image
+        src="/cafes/espresso.png"
+        alt="Café Espresso"
+        fill
+        className="object-cover rounded-lg"
+      />
+    </CarouselItem>
+    <CarouselItem className="relative h-64 md:h-[400px]">
+      <Image
+        src="/cafes/frappe.png"
+        alt="Café Frappe"
+        fill
+        className="object-cover rounded-lg"
+      />
+    </CarouselItem>
+    <CarouselItem className="relative h-64 md:h-[400px]">
+      <Image
+        src="/cafes/mocha.png"
+        alt="Café Mocha"
+        fill
+        className="object-cover rounded-lg"
+      />
+    </CarouselItem>
+  </CarouselContent>
+</Carousel>
+>>>>>>> 169c2a1 (Añadir animaciones al carrousel)
         </div>
       </main>
     </div>
