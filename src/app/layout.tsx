@@ -30,7 +30,7 @@ export default function RootLayout({
         <Header />
 
         {/* Main crece para empujar el footer abajo */}
-        <main className="flex-1">
+        <main className="flex-1 md:ml-64">
           {children}
         </main>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+
 import {
   Carousel,
   CarouselContent,
@@ -46,7 +46,7 @@ export default function HomePage() {
                 fill
                 sizes="100vw"
                 quality={100}
-                className="object-contain bg-[url('/textures/paper-light.png')] bg-repeat bg-fixed p-12"
+                className="object-cover w-full h-full"
               />
             </CarouselItem>
           ))}
