@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,15 +18,15 @@ import {
   NavigationMenuLink,
   NavigationMenuList,
 } from "@/components/ui/navigation-menu";
+import { cn } from "@/lib/utils";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
   const links = [
-   
     { name: "Catálogo", href: "/catalogo-cafes" },
     { name: "Sobre Nosotros", href: "/sobre-nosotros" },
-    
   ];
 
   return (
@@ -45,7 +46,12 @@ export default function Header() {
               <NavigationMenuLink asChild>
                 <Link
                   href={link.href}
-                  className="text-sm font-medium text-amber-800 hover:text-amber-950 transition-colors"
+                  className={cn(
+                    "relative text-sm font-medium transition-colors after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-amber-950 after:transition-all",
+                    pathname === link.href
+                      ? "text-amber-950 font-bold after:w-full"
+                      : "text-amber-800 hover:text-amber-950 hover:after:w-full"
+                  )}
                 >
                   {link.name}
                 </Link>
@@ -74,7 +80,12 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="text-base font-medium text-amber-700 hover:text-amber-950 transition-colors"
+                  className={cn(
+                    "relative text-base font-medium transition-colors after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-amber-950 after:transition-all",
+                    pathname === link.href
+                      ? "text-amber-950 font-bold after:w-full"
+                      : "text-amber-700 hover:text-amber-950 hover:after:w-full"
+                  )}
                 >
                   {link.name}
                 </Link>
