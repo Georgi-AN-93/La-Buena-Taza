@@ -1,11 +1,16 @@
 "use client";
 
 import Image from "next/image";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { Star } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-// Datos de ejemplo (podrías cargarlos desde una API más adelante)
+// Datos de ejemplo
 const cafes = [
   {
     nombre: "Café Americano",
@@ -42,12 +47,34 @@ const cafes = [
     imagen: "/images/frappe.png",
     rating: 4.3,
   },
+{
+  nombre: "Café Azteca",
+  descripcion: "Café frío con notas de cacao y especias, acompañado de un toque de helado.",
+  precio: 4.0,
+  imagen: "/images/cafe-azteca.png",
+  rating: 4.5,
+},
+{
+  nombre: "Café Bombón",
+  descripcion: "Delicioso café espresso endulzado con leche condensada.",
+  precio: 3.8,
+  imagen: "/images/cafe-bombon.png",
+  rating: 4.7,
+},
+{
+  nombre: "Café Irlandés",
+  descripcion: "Café caliente con un toque de whisky y coronado con crema batida.",
+  precio: 4.5,
+  imagen: "/images/cafe-irlandes.png",
+  rating: 4.8,
+}
+
 ];
 
 export default function CatalogoPage() {
   return (
-    <main className="min-h-screen bg-black text-white py-16 px-6 md:px-12">
-      <h1 className="text-5xl font-extrabold text-center mb-12 text-amber-400 drop-shadow-md">
+    <main className="min-h-screen bg-gradient-to-b from-[#f0ebe3] to-[#dcd2c2] text-[#3b2f2f] py-16 px-6 md:px-12">
+      <h1 className="text-5xl font-extrabold text-center mb-12 text-[#7a5c3a] drop-shadow-md">
         Nuestro Catálogo ☕
       </h1>
 
@@ -55,26 +82,26 @@ export default function CatalogoPage() {
         {cafes.map((cafe) => (
           <Card
             key={cafe.nombre}
-            className="bg-zinc-900 border-zinc-800 hover:scale-[1.02] transition-transform duration-300 shadow-lg"
+            className="bg-[#faf7f2] border border-[#e3dcd0] hover:scale-[1.02] transition-transform duration-300 shadow-md hover:shadow-lg hover:shadow-[#c9bba4]/30 rounded-2xl"
           >
             {/* Imagen */}
-            <CardHeader className="relative w-full h-56 overflow-hidden rounded-t-2xl">
+            <CardHeader className="relative w-full h-56 overflow-hidden rounded-t-2xl bg-[#f5f2ec]">
               <Image
                 src={cafe.imagen}
                 alt={cafe.nombre}
                 fill
                 sizes="100vw"
-                className="object-contain bg-black p-4"
+                className="object-contain p-4"
               />
             </CardHeader>
 
             {/* Contenido */}
             <CardContent className="p-5 flex flex-col gap-3">
-              <CardTitle className="text-xl font-semibold text-amber-300">
+              <CardTitle className="text-xl font-semibold text-amber-700">
                 {cafe.nombre}
               </CardTitle>
-              <p className="text-sm text-gray-300">{cafe.descripcion}</p>
-              <p className="text-lg font-bold text-white mt-2">
+              <p className="text-sm text-[#5c4a3b]">{cafe.descripcion}</p>
+              <p className="text-lg font-bold text-[#7a5c3a] mt-2">
                 {cafe.precio.toFixed(2)} €
               </p>
 
@@ -86,8 +113,8 @@ export default function CatalogoPage() {
                     size={16}
                     className={cn(
                       i < Math.round(cafe.rating)
-                        ? "text-amber-400 fill-amber-400"
-                        : "text-zinc-600"
+                        ? "text-[#c49a6c] fill-[#c49a6c]"
+                        : "text-[#d6c8b8]"
                     )}
                   />
                 ))}

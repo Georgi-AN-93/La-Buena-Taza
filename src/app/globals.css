@@ -22,5 +22,11 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Cormorant Garamond', serif;
+
+  /* 🧶 Añade esto para el patrón */
+  background-image: url("/textures/paper-light.png");
+  background-repeat: repeat;
+  background-size: auto;
+  background-attachment: fixed; /* opcional: da sensación de fondo fijo */
 }

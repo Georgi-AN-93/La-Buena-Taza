@@ -74,7 +74,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="text-base font-medium text-amber-800 hover:text-amber-950 transition-colors"
+                  className="text-base font-medium text-amber-700 hover:text-amber-950 transition-colors"
                 >
                   {link.name}
                 </Link>
