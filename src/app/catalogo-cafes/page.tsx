@@ -85,15 +85,18 @@ export default function CatalogoPage() {
             className="bg-[#faf7f2] border border-[#e3dcd0] hover:scale-[1.02] transition-transform duration-300 shadow-md hover:shadow-lg hover:shadow-[#c9bba4]/30 rounded-2xl"
           >
             {/* Imagen */}
-            <CardHeader className="relative w-full h-56 overflow-hidden rounded-t-2xl bg-[#f5f2ec]">
-              <Image
-                src={cafe.imagen}
-                alt={cafe.nombre}
-                fill
-                sizes="100vw"
-                className="object-contain p-4"
-              />
-            </CardHeader>
+<CardHeader className="relative w-full h-56  p-4 flex items-center justify-center "> 
+    {/* AÑADIDO: rounded-2xl (o el que prefieras, ej: rounded-xl) */}
+    <div className="relative w-full h-full rounded-xl overflow-hidden shadow-none">
+        <Image
+            src={cafe.imagen}
+            alt={cafe.nombre}
+            fill
+            sizes="100vw"
+            className="object-cover w-full h-full"
+        />
+    </div>
+</CardHeader>
 
             {/* Contenido */}
             <CardContent className="p-5 flex flex-col gap-3">
